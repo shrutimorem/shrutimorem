@@ -11,10 +11,10 @@ Computer Engineering student interested in building practical solutions through 
 
 ### Featured Projects
 
-- **Byproduct Bazaar** – Contributed to frontend development and UI design of an industrial byproduct marketplace.
-- **Habit Tracker** – Google Sheets-based habit tracking system using Google Apps Script.
-- **E-Waste Management Platform** – Sustainable e-waste management project.
-- **Gold Price Intelligence** – Data analytics and ML project (Work in Progress).
+- **[Byproduct Bazaar](https://github.com/shrutimorem/byproduct-bazaar)** – Contributed to frontend development and UI design of an industrial byproduct marketplace.
+- **[Habit Tracker](https://github.com/shrutimorem/habit-tracker)** – Google Sheets-based habit tracking system using Google Apps Script.
+- **[E-Waste Management Platform](https://github.com/shrutimorem/E-Waste-Management-Platform)** – Team project focused on sustainable e-waste management.
+- **[Gold Price Intelligence](https://github.com/shrutimorem/Gold-Price-Intelligence)** – Data analytics and ML project (Work in Progress).
 
 ---
 
