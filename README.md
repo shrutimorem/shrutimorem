@@ -7,7 +7,7 @@ Computer Engineering student interested in building practical solutions through 
 - 🔍 Interested in Artificial Intelligence and Information Security.
 - 🛠️ Building projects and experimenting with automation.
 
-#Featured Projects
+Featured Projects
 
 Byproduct Bazaar – Contributed to frontend development and UI design of an industrial byproduct marketplace.
 View Project
@@ -16,3 +16,4 @@ Gold Price Intelligence – Data analytics and ML project (Work in Progress).
 E-Waste Management Platform – Sustainable e-waste management project.
 
 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/shrutimorem/) · [GitHub](https://github.com/shrutimorem)
+
