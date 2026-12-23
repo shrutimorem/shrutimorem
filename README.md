@@ -7,7 +7,7 @@ Computer Engineering student interested in building practical solutions through 
 - 🔍 Interested in Artificial Intelligence and Information Security.
 - 🛠️ Building projects and experimenting with automation.
 
-Featured Projects
+#Featured Projects
 
 Byproduct Bazaar – Contributed to frontend development and UI design of an industrial byproduct marketplace.
 View Project
