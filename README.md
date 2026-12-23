@@ -11,7 +11,7 @@ Computer Engineering student interested in building practical solutions through 
 
 ### Featured Projects
 
-- **Byproduct Bazaar – Contributed to frontend development and UI design of an industrial byproduct marketplace.
+- **Byproduct Bazaar** – Contributed to frontend development and UI design of an industrial byproduct marketplace.
 - **Habit Tracker** – Google Sheets-based habit tracking system using Google Apps Script.
 - **E-Waste Management Platform** – Sustainable e-waste management project.
 - **Gold Price Intelligence** – Data analytics and ML project (Work in Progress).
