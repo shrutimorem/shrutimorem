@@ -7,4 +7,4 @@ Computer Engineering student interested in building practical solutions through 
 - 🔍 Interested in Artificial Intelligence and Information Security.
 - 🛠️ Building projects and experimenting with automation.
 
-**Let's connect:** [LinkedIn]([https://www.linkedin.com/in/shrutimorem/]) · [GitHub](https://github.com/shrutimorem)
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/shrutimorem/) · [GitHub](https://github.com/shrutimorem)
